@@ -1,55 +1,84 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=80&lines=The+hard+part+was+never+writing+code.;It's+shipping+it." alt="Typing SVG" />
-</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Milad Shaddelan</strong><br/>
-  <code>Founder</code> &nbsp;|&nbsp; <code>Engineer @ Hedge Fund</code> &nbsp;|&nbsp; <code>Artist</code> &nbsp;|&nbsp; <a href="https://www.goodreads.com/user/show/106770735-milad-shad"><code>Avid Reader</code></a> &nbsp;|&nbsp; <code>Competitive Gamer</code> &nbsp;|&nbsp; <code>Cat Dad</code>
-</p>
+<img src="./assets/animated-banner.svg" width="100%" alt="Animated machine-learning training terminal" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Claude_AI-D4A574?style=flat-square&logo=anthropic&logoColor=white" />
-</p>
+<h1>Milad Shaddelan</h1>
+
+<p><strong>I build systems that turn ambitious ideas into shipped software.</strong></p>
+
+<p>Founder building AI development infrastructure · Data engineer in finance · Artist, reader, gamer, and cat dad</p>
+
+[![Website](https://img.shields.io/badge/Website-miladblog.com-111827?style=for-the-badge&logo=safari&logoColor=white)](https://miladblog.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milad-shaddelan/)
+[![Goodreads](https://img.shields.io/badge/Goodreads-Reading-372213?style=for-the-badge&logo=goodreads&logoColor=white)](https://www.goodreads.com/user/show/106770735-milad-shad)
+
+</div>
 
 ---
 
-### What I Believe
+## What I care about
 
-AI won't replace developers — it'll make every developer a project manager of an army of agents. I've seen this pattern before: in civil engineering, a project succeeds when it's **planned in enough detail that any qualified team can execute the scope**. The materials set the constraints. The plan sets the outcome.
+The hard part of software was never writing code. It was turning intent into a reliable system—and getting that system into production.
 
-Software is catching up. When you break work into well-scoped tasks with clear constraints, AI agents execute like an ant colony — fast, parallel, and reliable. Most people focus on making AI write code. I'm focused on **the orchestration that turns generated code into shipped software**: planning, validation, and quality gates.
+AI changes the scale of the work, but not the fundamentals. Agents perform best when the plan is explicit, responsibilities are bounded, and quality is continuously verified. I am building around that idea: **orchestration, validation, and delivery infrastructure for teams of coding agents**.
 
-> AI didn't kill my job. It gave me leverage to build at a speed I never thought possible.
+> The future developer is less like a typist and more like the technical lead of a fast, tireless team.
 
----
+## Selected work
 
-### What I'm Building
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://miladblog.com/">Qalib</a></h3>
+      <p><strong>Where code takes form.</strong></p>
+      <p>AI-powered software orchestration focused on the full path from a product idea to validated, production-ready code.</p>
+      <p><code>agent orchestration</code> <code>quality gates</code> <code>developer tooling</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiladShd/oss-radar">OSS Radar</a></h3>
+      <p><strong>Open-source intelligence, managed by AI.</strong></p>
+      <p>Forecasts Python and AI package momentum while monitoring dependency risk. Runs on GCP with an infrastructure-as-code deployment.</p>
+      <p><code>Python</code> <code>BigQuery</code> <code>Cloud Run</code> <code>Terraform</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Experiments</h3>
+      <p><strong>Learning by shipping.</strong></p>
+      <p>Small products, infrastructure experiments, and agent-built proofs of concept—used to test ideas under real constraints.</p>
+      <p><code>distributed systems</code> <code>ML</code> <code>product engineering</code></p>
+    </td>
+  </tr>
+</table>
 
-```python
-products = {
-    "qalib":   "Your AI team writes code. Qalib makes sure it actually works before it hits production.",
-    "lynurl":  "URL shortener — built mostly by agents as a proof of concept for the workflow above",
-}
+## Current focus
+
+```text
+01  Plan      Turn ambiguous product intent into executable scopes
+02  Delegate  Give specialized agents clear ownership and constraints
+03  Verify    Treat tests, security, and quality checks as release gates
+04  Ship      Make production delivery part of the system—not an afterthought
 ```
 
+## Tools I reach for
+
+**Languages:** Python, TypeScript, SQL, Dart<br>
+**Product:** FastAPI, Next.js, Flutter, PostgreSQL, Redis<br>
+**Infrastructure:** Docker, AWS, GCP, Terraform, GitHub Actions<br>
+**AI systems:** agent orchestration, evaluation, retrieval, automated quality control
+
+## Beyond the terminal
+
+I make art, read obsessively, play games competitively, and answer to a cat. Those things are not side notes; they shape how I think about craft, systems, and the people using what we build.
+
 ---
 
-### Let's Talk
+<div align="center">
 
-If you're figuring out how to actually **ship with AI agents** — not just generate code but get it to production — I'm always down to compare notes. Building in the open and happy to jam on ideas.
+### Working on agentic software, data infrastructure, or a difficult idea?
 
-<p align="center">
-  <a href="https://miladblog.com/"><img src="https://img.shields.io/badge/-Website-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/milad-shaddelan/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
-  <a href="https://github.com/MiladShd"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+I am always happy to compare notes with thoughtful builders.
 
+**[Start a conversation on LinkedIn](https://www.linkedin.com/in/milad-shaddelan/)** · **[See what I am building](https://miladblog.com/)**
+
+</div>
