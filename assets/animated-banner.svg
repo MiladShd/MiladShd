@@ -1,137 +1,101 @@
-<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#050816"/>
-      <stop offset=".55" stop-color="#090D1D"/>
-      <stop offset="1" stop-color="#060913"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#22D3EE"/>
-      <stop offset=".52" stop-color="#8B5CF6"/>
-      <stop offset="1" stop-color="#EC4899"/>
-    </linearGradient>
-    <linearGradient id="chartFill" x1="0" y1="80" x2="0" y2="330" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B5CF6" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity=".055"/>
+    <pattern id="paper" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".7" fill="#1D1D1B" opacity=".09"/>
     </pattern>
-    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    <clipPath id="terminalClip">
-      <rect x="58" y="78" width="590" height="266" rx="8"/>
+    <clipPath id="plot">
+      <rect x="720" y="64" width="410" height="268"/>
     </clipPath>
   </defs>
 
-  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
-  <rect x=".75" y=".75" width="1198.5" height="418.5" rx="23.25" fill="none" stroke="url(#accent)" stroke-width="1.5"/>
+  <rect width="1200" height="400" rx="18" fill="#F1EBDD"/>
+  <rect width="1200" height="400" rx="18" fill="url(#paper)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="#1D1D1B" stroke-width="2"/>
 
-  <!-- terminal chrome -->
-  <rect x="42" y="34" width="646" height="352" rx="16" fill="#080C18" stroke="#334155"/>
-  <path d="M42 70H688" stroke="#334155"/>
-  <circle cx="66" cy="52" r="5" fill="#FB7185"/>
-  <circle cx="84" cy="52" r="5" fill="#FBBF24"/>
-  <circle cx="102" cy="52" r="5" fill="#34D399"/>
-  <text x="365" y="57" text-anchor="middle" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    training://agent-orchestrator
-  </text>
+  <!-- editorial masthead -->
+  <rect x="0" y="0" width="24" height="400" rx="12" fill="#2457C5"/>
+  <text x="64" y="58" fill="#1D1D1B" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4">EXPERIMENT LOG / 10,000 TRIES</text>
+  <text x="1136" y="58" text-anchor="end" fill="#1D1D1B" font-family="Arial, Helvetica, sans-serif" font-size="12">STATUS: IN PROGRESS</text>
+  <path d="M64 76H1136" stroke="#1D1D1B" stroke-width="2"/>
 
-  <!-- terminal output -->
-  <g clip-path="url(#terminalClip)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">
-    <text x="64" y="105" fill="#64748B">$</text>
-    <text x="84" y="105" fill="#E2E8F0">python train.py --model orchestrator-v42</text>
+  <!-- attempt ledger -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="64" y="111" fill="#68645B" font-size="11" letter-spacing="2">ATTEMPT</text>
+    <text x="190" y="111" fill="#68645B" font-size="11" letter-spacing="2">RESULT</text>
+    <text x="510" y="111" fill="#68645B" font-size="11" letter-spacing="2">NEXT</text>
 
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.08;.86;.96;1" dur="9s" repeatCount="indefinite"/>
-      <text x="64" y="142" fill="#64748B">[boot]</text>
-      <text x="130" y="142" fill="#22D3EE">spawning 8 parallel agents...</text>
+      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.06;.88;.97;1" dur="10s" repeatCount="indefinite"/>
+      <text x="64" y="152" fill="#1D1D1B" font-size="18">00001</text>
+      <text x="190" y="152" fill="#F05A28" font-size="18">FAILED</text>
+      <text x="510" y="152" fill="#1D1D1B" font-size="18">change one thing</text>
+      <path d="M64 166H656" stroke="#1D1D1B" opacity=".18"/>
     </g>
+
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.15;.2;.96;1" dur="9s" repeatCount="indefinite"/>
-      <text x="64" y="181" fill="#A78BFA">epoch 0001</text>
-      <text x="184" y="181" fill="#94A3B8">loss</text>
-      <text x="234" y="181" fill="#F8FAFC">0.842</text>
-      <text x="312" y="181" fill="#475569">▓▓░░░░░░░░</text>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.2;.25;.97;1" dur="10s" repeatCount="indefinite"/>
+      <text x="64" y="207" fill="#1D1D1B" font-size="18">00238</text>
+      <text x="190" y="207" fill="#F05A28" font-size="18">FAILED</text>
+      <text x="510" y="207" fill="#1D1D1B" font-size="18">keep the lesson</text>
+      <path d="M64 221H656" stroke="#1D1D1B" opacity=".18"/>
     </g>
+
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.34;.39;.96;1" dur="9s" repeatCount="indefinite"/>
-      <text x="64" y="220" fill="#A78BFA">epoch 2500</text>
-      <text x="184" y="220" fill="#94A3B8">loss</text>
-      <text x="234" y="220" fill="#F8FAFC">0.091</text>
-      <text x="312" y="220" fill="#6366F1">▓▓▓▓▓▓░░░░</text>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.4;.45;.97;1" dur="10s" repeatCount="indefinite"/>
+      <text x="64" y="262" fill="#1D1D1B" font-size="18">04096</text>
+      <text x="190" y="262" fill="#F05A28" font-size="18">FAILED BETTER</text>
+      <text x="510" y="262" fill="#1D1D1B" font-size="18">try again</text>
+      <path d="M64 276H656" stroke="#1D1D1B" opacity=".18"/>
     </g>
+
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.54;.59;.96;1" dur="9s" repeatCount="indefinite"/>
-      <text x="64" y="259" fill="#A78BFA">epoch 10000</text>
-      <text x="194" y="259" fill="#94A3B8">loss</text>
-      <text x="244" y="259" fill="#F8FAFC">0.003</text>
-      <text x="322" y="259" fill="#22D3EE">▓▓▓▓▓▓▓▓▓▓</text>
-      <text x="468" y="259" fill="#34D399" filter="url(#glow)">✓</text>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.7;.74;.96;1" dur="9s" repeatCount="indefinite"/>
-      <text x="64" y="308" fill="#34D399" filter="url(#glow)">CONVERGED</text>
-      <text x="170" y="308" fill="#475569">→</text>
-      <text x="197" y="308" fill="#E2E8F0">ready to ship</text>
-      <rect x="340" y="293" width="9" height="18" fill="#22D3EE">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.62;.67;.97;1" dur="10s" repeatCount="indefinite"/>
+      <text x="64" y="317" fill="#2457C5" font-size="18" font-weight="700">10000</text>
+      <text x="190" y="317" fill="#2457C5" font-size="18" font-weight="700">RUNNING</text>
+      <text x="510" y="317" fill="#1D1D1B" font-size="18">still curious</text>
+      <rect x="635" y="301" width="10" height="19" fill="#2457C5">
         <animate attributeName="opacity" values="1;0;1" dur=".8s" repeatCount="indefinite"/>
       </rect>
     </g>
   </g>
 
-  <!-- loss chart -->
-  <g transform="translate(735 45)">
-    <text x="0" y="18" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">LIVE LOSS</text>
-    <text x="410" y="18" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-      RUN 0x2A
-    </text>
-    <path d="M0 44H410M0 108H410M0 172H410M0 236H410M0 300H410" stroke="#334155" stroke-opacity=".42"/>
-    <path d="M0 44V300M102 44V300M205 44V300M307 44V300M410 44V300" stroke="#334155" stroke-opacity=".28"/>
-    <text x="-10" y="49" text-anchor="end" fill="#475569" font-family="monospace" font-size="10">1.0</text>
-    <text x="-10" y="177" text-anchor="end" fill="#475569" font-family="monospace" font-size="10">0.5</text>
-    <text x="-10" y="304" text-anchor="end" fill="#475569" font-family="monospace" font-size="10">0.0</text>
+  <!-- trial plot -->
+  <g>
+    <rect x="696" y="88" width="440" height="268" fill="#E8E0CF" stroke="#1D1D1B" stroke-width="2"/>
+    <path d="M720 112V332H1112M720 277H1112M720 222H1112M720 167H1112M818 112V332M916 112V332M1014 112V332M1112 112V332" stroke="#1D1D1B" opacity=".16"/>
+    <text x="704" y="102" fill="#1D1D1B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2">WHAT IF?</text>
 
-    <path d="M0 57C28 68 44 95 69 107C96 120 115 155 143 171C171 187 183 219 218 234C248 247 266 266 300 277C334 288 365 295 410 298V300H0Z" fill="url(#chartFill)" opacity="0">
-      <animate attributeName="opacity" values="0;.18;.18;0" keyTimes="0;.12;.94;1" dur="9s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0 57C28 68 44 95 69 107C96 120 115 155 143 171C171 187 183 219 218 234C248 247 266 266 300 277C334 288 365 295 410 298" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" filter="url(#glow)">
-      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;.12;.72;.94;1" dur="9s" repeatCount="indefinite"/>
-    </path>
+    <g clip-path="url(#plot)">
+      <path d="M720 294C765 267 788 303 818 274C850 242 875 271 916 229C951 194 980 229 1014 179C1046 132 1072 169 1112 122" fill="none" stroke="#2457C5" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+        <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;.08;.8;.96;1" dur="10s" repeatCount="indefinite"/>
+      </path>
 
-    <g fill="#22D3EE" filter="url(#glow)">
-      <circle cx="69" cy="107" r="4" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.24;.28;.94;1" dur="9s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="218" cy="234" r="4" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.46;.5;.94;1" dur="9s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="410" cy="298" r="5" opacity="0">
-        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.68;.72;.94;1" dur="9s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="4;7;4" begin="6.4s" dur="1.2s" repeatCount="indefinite"/>
+      <g fill="#F05A28">
+        <circle cx="752" cy="281" r="7" opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.92;1" dur="10s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M744 273L760 289M760 273L744 289" stroke="#F1EBDD" stroke-width="2" opacity="0">
+          <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.92;1" dur="10s" repeatCount="indefinite"/>
+        </path>
+        <circle cx="861" cy="254" r="7" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.28;.32;.92;1" dur="10s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="966" cy="213" r="7" opacity="0">
+          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.48;.52;.92;1" dur="10s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <circle cx="1112" cy="122" r="9" fill="#2457C5" opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.72;.76;.92;1" dur="10s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="7;12;7" begin="7.3s" dur="1.4s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <!-- progress rail -->
-    <rect x="0" y="326" width="410" height="5" rx="2.5" fill="#1E293B"/>
-    <rect x="0" y="326" width="0" height="5" rx="2.5" fill="url(#accent)" filter="url(#glow)">
-      <animate attributeName="width" values="0;0;410;410;0" keyTimes="0;.08;.75;.94;1" dur="9s" repeatCount="indefinite"/>
-    </rect>
-    <text x="0" y="353" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">GRADIENT DESCENT</text>
-    <text x="410" y="353" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" opacity="0">
-      STABLE ✓
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.72;.76;.94;1" dur="9s" repeatCount="indefinite"/>
-    </text>
+    <text x="720" y="350" fill="#68645B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">FAILURE → INFORMATION → ANOTHER TRY</text>
   </g>
 
-  <!-- scanline -->
-  <rect x="43" y="72" width="644" height="2" fill="#22D3EE" opacity=".13">
-    <animate attributeName="y" values="72;382;72" dur="6s" repeatCount="indefinite"/>
+  <rect x="64" y="349" width="592" height="7" fill="#D7CEBB"/>
+  <rect x="64" y="349" width="0" height="7" fill="#2457C5">
+    <animate attributeName="width" values="0;0;592;592;0" keyTimes="0;.04;.82;.96;1" dur="10s" repeatCount="indefinite"/>
   </rect>
 </svg>
