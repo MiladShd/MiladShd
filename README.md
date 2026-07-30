@@ -20,7 +20,7 @@
     </td>
     <td width="25%" align="center" valign="top">
       <h3>Proteus</h3>
-      <sub>Self-hosted infrastructure experiment</sub>
+      <sub>Private browsing on public networks</sub>
     </td>
   </tr>
 </table>
